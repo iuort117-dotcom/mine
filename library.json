@@ -154,7 +154,12 @@
           "path": "assets/char_41900c61-c6c5-4b81-a1bd-6826996dde60/4bfee221ffe14829ba1b9ac5da04806f.png"
         }
       ]
+    },
+    {
+      "id": "char_82275c4a-1671-40dd-950f-c048d5e46162",
+      "name": "미궁 에덴",
+      "images": []
     }
   ],
-  "activeCharId": "char_41900c61-c6c5-4b81-a1bd-6826996dde60"
+  "activeCharId": "char_82275c4a-1671-40dd-950f-c048d5e46162"
 }
