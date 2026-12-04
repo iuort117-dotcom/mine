@@ -198,7 +198,12 @@
     {
       "id": "char_8fde12ef-2e7b-4b91-be26-f1133b1f3dee",
       "name": "류혜영",
-      "images": []
+      "images": [
+        {
+          "id": "img_61148a5d-56f0-4240-822f-f18d65079c56",
+          "path": "assets/char_8fde12ef-2e7b-4b91-be26-f1133b1f3dee/688f3a599d5943a1988ca709bb98b6e2.jpg"
+        }
+      ]
     }
   ],
   "activeCharId": "char_8fde12ef-2e7b-4b91-be26-f1133b1f3dee"
