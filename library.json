@@ -188,7 +188,12 @@
     {
       "id": "char_90592ead-e17a-4e02-aa21-21b69bba0764",
       "name": "살아남기",
-      "images": []
+      "images": [
+        {
+          "id": "img_c9a794a0-b2a0-4bc6-b546-e261bccd2463",
+          "path": "assets/char_90592ead-e17a-4e02-aa21-21b69bba0764/6fad2312511942299ab3ade104c743e7.png"
+        }
+      ]
     }
   ],
   "activeCharId": "char_90592ead-e17a-4e02-aa21-21b69bba0764"
