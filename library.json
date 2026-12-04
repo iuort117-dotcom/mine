@@ -3,7 +3,36 @@
     {
       "id": "char_2b9ad2a4-1637-4253-8974-7e444d0d32a4",
       "name": "류혜영",
-      "images": []
+      "images": [
+        {
+          "id": "img_08c86683-cc3d-42eb-953c-dd9f5b36a537",
+          "path": "assets/char_2b9ad2a4-1637-4253-8974-7e444d0d32a4/7e83085861914a44bf711da7615ed508.webp"
+        },
+        {
+          "id": "img_76888360-94f9-4c32-862c-823ce1de91b9",
+          "path": "assets/char_2b9ad2a4-1637-4253-8974-7e444d0d32a4/48906359147f4c2992e5e98d4e38180d.jpg"
+        },
+        {
+          "id": "img_1402361a-5606-454a-abff-2bbac2e66c03",
+          "path": "assets/char_2b9ad2a4-1637-4253-8974-7e444d0d32a4/bb5e45a8574a46bbaa1db57511e74454.jpg"
+        },
+        {
+          "id": "img_121641a9-c963-4e12-8825-cbcacea5c79c",
+          "path": "assets/char_2b9ad2a4-1637-4253-8974-7e444d0d32a4/cd57d0dc3eba4161a3befcd9cee32aef.jpg"
+        },
+        {
+          "id": "img_f38e21c0-6177-4fde-96b5-9c367882cc9f",
+          "path": "assets/char_2b9ad2a4-1637-4253-8974-7e444d0d32a4/c4157ac3d003417e961518aa0710c979.jpg"
+        },
+        {
+          "id": "img_5c9a5776-ee70-4685-b916-8ada09f031a5",
+          "path": "assets/char_2b9ad2a4-1637-4253-8974-7e444d0d32a4/0faae7d77c0d4bc594f6afe2d71688ea.jpg"
+        },
+        {
+          "id": "img_f9a86208-0103-47ee-b1b3-4e232ee37658",
+          "path": "assets/char_2b9ad2a4-1637-4253-8974-7e444d0d32a4/12f5a1fa5e1f4581b90f6efaba14ac6f.webp"
+        }
+      ]
     }
   ],
   "activeCharId": "char_2b9ad2a4-1637-4253-8974-7e444d0d32a4"
