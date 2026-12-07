@@ -65,7 +65,20 @@
     {
       "id": "char_288a27b8-07b7-48f9-86d4-a7ab8384aada",
       "name": "공공재-조선",
-      "images": []
+      "images": [
+        {
+          "id": "img_2a58b9cf-b54e-489c-82cf-b8a967ac8bff",
+          "path": "assets/char_288a27b8-07b7-48f9-86d4-a7ab8384aada/1cd4029fcb3e45029266e0f81a7b25e7.png"
+        },
+        {
+          "id": "img_f4b3f043-c698-4464-9882-3176550dcae7",
+          "path": "assets/char_288a27b8-07b7-48f9-86d4-a7ab8384aada/dc0e9588fe104a58a5446dfc7a2b0c8e.png"
+        },
+        {
+          "id": "img_d91aa49f-b837-4a82-b370-ae9a0a8a677d",
+          "path": "assets/char_288a27b8-07b7-48f9-86d4-a7ab8384aada/32fa5599c79e4666a369698d7a1504c2.png"
+        }
+      ]
     }
   ],
   "activeCharId": "char_288a27b8-07b7-48f9-86d4-a7ab8384aada"
