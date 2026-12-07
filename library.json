@@ -83,7 +83,12 @@
           "path": "assets/char_288a27b8-07b7-48f9-86d4-a7ab8384aada/910d3cca175941a6b47af832622569cc.png"
         }
       ]
+    },
+    {
+      "id": "char_e7525c01-6750-46a9-87be-3e1e3c8de016",
+      "name": "채도운",
+      "images": []
     }
   ],
-  "activeCharId": "char_288a27b8-07b7-48f9-86d4-a7ab8384aada"
+  "activeCharId": "char_e7525c01-6750-46a9-87be-3e1e3c8de016"
 }
