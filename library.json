@@ -145,7 +145,12 @@
           "path": "assets/char_0a58775c-255b-4940-8f0a-e6fe48e3cdd9/411ceb41944c47228d5490ea74ddeb89.png"
         }
       ]
+    },
+    {
+      "id": "char_8684436f-9fd5-49d4-b863-3750d2fcbf30",
+      "name": "레니 블랑",
+      "images": []
     }
   ],
-  "activeCharId": "char_0a58775c-255b-4940-8f0a-e6fe48e3cdd9"
+  "activeCharId": "char_8684436f-9fd5-49d4-b863-3750d2fcbf30"
 }
