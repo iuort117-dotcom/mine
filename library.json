@@ -113,7 +113,12 @@
     {
       "id": "char_63ecce0b-891b-4d0e-8c08-1d1121645669",
       "name": "공공재",
-      "images": []
+      "images": [
+        {
+          "id": "img_1ec0ae5c-d431-40e5-9db8-db3ba24b0d64",
+          "path": "assets/char_63ecce0b-891b-4d0e-8c08-1d1121645669/5b918ce6e0134571b96949ae9dea1e8c.webp"
+        }
+      ]
     }
   ],
   "activeCharId": "char_63ecce0b-891b-4d0e-8c08-1d1121645669"
