@@ -119,7 +119,12 @@
           "path": "assets/char_63ecce0b-891b-4d0e-8c08-1d1121645669/5b918ce6e0134571b96949ae9dea1e8c.webp"
         }
       ]
+    },
+    {
+      "id": "char_0a58775c-255b-4940-8f0a-e6fe48e3cdd9",
+      "name": "살아남기",
+      "images": []
     }
   ],
-  "activeCharId": "char_63ecce0b-891b-4d0e-8c08-1d1121645669"
+  "activeCharId": "char_0a58775c-255b-4940-8f0a-e6fe48e3cdd9"
 }
