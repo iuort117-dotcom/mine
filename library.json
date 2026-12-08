@@ -109,7 +109,12 @@
           "path": "assets/char_e7525c01-6750-46a9-87be-3e1e3c8de016/6ed1d842f2cb4c9abf48546493f3151a.png"
         }
       ]
+    },
+    {
+      "id": "char_63ecce0b-891b-4d0e-8c08-1d1121645669",
+      "name": "공공재",
+      "images": []
     }
   ],
-  "activeCharId": "char_e7525c01-6750-46a9-87be-3e1e3c8de016"
+  "activeCharId": "char_63ecce0b-891b-4d0e-8c08-1d1121645669"
 }
