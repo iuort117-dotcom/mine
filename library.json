@@ -117,6 +117,10 @@
         {
           "id": "img_1ec0ae5c-d431-40e5-9db8-db3ba24b0d64",
           "path": "assets/char_63ecce0b-891b-4d0e-8c08-1d1121645669/5b918ce6e0134571b96949ae9dea1e8c.webp"
+        },
+        {
+          "id": "img_a826a375-44ed-42f5-85a7-0ce27b0e031b",
+          "path": "assets/char_63ecce0b-891b-4d0e-8c08-1d1121645669/b6a543eea9804c7b963ac4eeca6f2bb5.png"
         }
       ]
     },
@@ -157,5 +161,5 @@
       ]
     }
   ],
-  "activeCharId": "char_8684436f-9fd5-49d4-b863-3750d2fcbf30"
+  "activeCharId": "char_63ecce0b-891b-4d0e-8c08-1d1121645669"
 }
