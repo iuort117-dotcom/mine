@@ -149,7 +149,12 @@
     {
       "id": "char_8684436f-9fd5-49d4-b863-3750d2fcbf30",
       "name": "레니 블랑",
-      "images": []
+      "images": [
+        {
+          "id": "img_562153b8-ecb3-4e80-b6bc-a2916e3d59ac",
+          "path": "assets/char_8684436f-9fd5-49d4-b863-3750d2fcbf30/d050f67538c74c30b05c8aa2710d7b2f.jpg"
+        }
+      ]
     }
   ],
   "activeCharId": "char_8684436f-9fd5-49d4-b863-3750d2fcbf30"
