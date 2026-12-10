@@ -167,7 +167,12 @@
     {
       "id": "char_244ae036-ee75-4b22-bd86-c0c0f2119b5a",
       "name": "퍼비든",
-      "images": []
+      "images": [
+        {
+          "id": "img_9250e832-38bb-4a67-98e3-11604a228e2d",
+          "path": "assets/char_244ae036-ee75-4b22-bd86-c0c0f2119b5a/80685a76bcb544ef8d33af089ef4616f.jpg"
+        }
+      ]
     }
   ],
   "activeCharId": "char_244ae036-ee75-4b22-bd86-c0c0f2119b5a"
