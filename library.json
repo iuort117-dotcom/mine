@@ -177,7 +177,12 @@
           "path": "assets/char_244ae036-ee75-4b22-bd86-c0c0f2119b5a/6f477777d5ac41cdbc8fc5c513e096e7.jpg"
         }
       ]
+    },
+    {
+      "id": "char_06fc758e-43fd-42c8-976d-3953dfc9e276",
+      "name": "버니붐",
+      "images": []
     }
   ],
-  "activeCharId": "char_244ae036-ee75-4b22-bd86-c0c0f2119b5a"
+  "activeCharId": "char_06fc758e-43fd-42c8-976d-3953dfc9e276"
 }
