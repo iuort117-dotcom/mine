@@ -227,7 +227,12 @@
           "path": "assets/char_06fc758e-43fd-42c8-976d-3953dfc9e276/1337ae6ce647413399fc83ff49f900e1.png"
         }
       ]
+    },
+    {
+      "id": "char_874cc604-2a63-45ef-b698-de00050c9312",
+      "name": "XX.tv",
+      "images": []
     }
   ],
-  "activeCharId": "char_06fc758e-43fd-42c8-976d-3953dfc9e276"
+  "activeCharId": "char_874cc604-2a63-45ef-b698-de00050c9312"
 }
