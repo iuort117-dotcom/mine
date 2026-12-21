@@ -231,7 +231,16 @@
     {
       "id": "char_874cc604-2a63-45ef-b698-de00050c9312",
       "name": "XX.tv",
-      "images": []
+      "images": [
+        {
+          "id": "img_61abf974-550d-4381-bd43-a5241805ad45",
+          "path": "assets/char_874cc604-2a63-45ef-b698-de00050c9312/5f6f892187ae4fba953cc9ffd1979865.jpg"
+        },
+        {
+          "id": "img_84e7493c-d9c8-4641-852d-c87c7315c707",
+          "path": "assets/char_874cc604-2a63-45ef-b698-de00050c9312/cedcf55e6a664e85b9b78066a0b4b963.jpg"
+        }
+      ]
     }
   ],
   "activeCharId": "char_874cc604-2a63-45ef-b698-de00050c9312"
