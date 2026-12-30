@@ -245,7 +245,12 @@
     {
       "id": "char_8ed5ffbc-6297-4e03-99f1-93013c0100b7",
       "name": "신유호",
-      "images": []
+      "images": [
+        {
+          "id": "img_a664d2f5-01d5-4d79-8919-1aee1f7f6cf7",
+          "path": "assets/char_8ed5ffbc-6297-4e03-99f1-93013c0100b7/a761def728de4b59823f52f050edb856.png"
+        }
+      ]
     }
   ],
   "activeCharId": "char_8ed5ffbc-6297-4e03-99f1-93013c0100b7"
